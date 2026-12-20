@@ -29,7 +29,6 @@ modules:
         - mullvad-vpn
         - mullvad-browser
         - brave-origin
-        - kde-connect
   
   - type: bling
     install:
