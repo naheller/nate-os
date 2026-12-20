@@ -29,7 +29,9 @@ modules:
         - mullvad-vpn
         - mullvad-browser
         - brave-origin
-        - firefox
+    remove:
+      packages:
+        - tailscale
   
   - type: bling
     install:
