@@ -29,6 +29,7 @@ modules:
         - mullvad-vpn
         - mullvad-browser
         - brave-origin
+        - firefox
   
   - type: bling
     install:
