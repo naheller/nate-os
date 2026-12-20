@@ -18,6 +18,10 @@ modules:
         destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
 
   - type: dnf
+    builddep:
+      skip-unavailable: true
+      packages:
+        - firefox
     repos:
       files:
         - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
@@ -29,6 +33,7 @@ modules:
         - mullvad-vpn
         - mullvad-browser
         - brave-origin
+        - firefox
     remove:
       packages:
         - tailscale
