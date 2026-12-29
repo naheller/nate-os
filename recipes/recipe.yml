@@ -19,6 +19,8 @@ modules:
 
   - type: dnf
     repos:
+      enable:
+        - fedora-cisco-openh264 # For Firefox
       files:
         - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
         - https://repository.mullvad.net/rpm/stable/mullvad.repo
@@ -29,6 +31,7 @@ modules:
         - mullvad-vpn
         - mullvad-browser
         - brave-origin
+        - firefox
     remove:
       packages:
         - tailscale
